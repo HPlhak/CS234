@@ -1,0 +1,24 @@
+{
+  "variant": "finite",
+  "delta": 0.9,
+  "steps": 5000,
+  "seed": 0,
+  "depth": 10,
+  "alpha": 2.0,
+  "beta": 1.0,
+  "hp": {
+    "total_timesteps": 5000,
+    "rollout_steps": 2048,
+    "gamma": 0.99,
+    "gae_lambda": 0.95,
+    "learning_rate": 0.0003,
+    "update_epochs": 10,
+    "minibatch_size": 64,
+    "clip_coef": 0.2,
+    "vf_coef": 0.5,
+    "ent_coef": 0.01,
+    "max_grad_norm": 0.5,
+    "normalize_advantages": true,
+    "device": "cpu"
+  }
+}
